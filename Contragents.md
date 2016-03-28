@@ -3,3 +3,5 @@
 Контрагентами можуть бути фізичні і юридичні особи. 
 
 Всі дані про контрагентів зберігаються в таблиці [Person](https://github.com/Marusyk/SmartVillageOnlineDBS/blob/master/15.Tables/Person.sql)
+
+WebAPI [`../api/Person/GET`](https://github.com/Marusyk/SmartVillageOnline/blob/master/WebUI/Controllers/API/PersonController.cs)
