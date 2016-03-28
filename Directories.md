@@ -20,7 +20,7 @@
 
 Перелік всіх довідників зберігається в таблиці **[SYS_Dictionary](https://github.com/Marusyk/SmartVillageOnlineDBS/blob/master/15.Tables/SYS_Dictionary.sql)**
 
-Список всіх доступних в системі довідників можна отримати GET запитом по адресу:
+Список всіх доступних в системі довідників можна отримати GET запитом по [адресу](https://github.com/Marusyk/SmartVillageOnline/blob/master/WebUI/Controllers/API/DictionaryController.cs):
 `../api/Dictionary`
 
 :warning: :information_source: Будь-яка зміна даних в таблицях з префіксом `SYS` ЗАБОРОНЕНА для користувачів веб додатку
